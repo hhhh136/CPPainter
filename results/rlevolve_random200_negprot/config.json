@@ -1,0 +1,15 @@
+{
+  "seq_path": "data/random_pools/random_200_negprot.txt",
+  "pretrained": "results/rlloop_known_seeds/best_mutator.pt",
+  "esm_path": "./data/external/hf_models/esm2_t6_8M_CPP_finetuned",
+  "max_length": 41,
+  "temperature": 2.0,
+  "n_steps": 20,
+  "batch_size": 128,
+  "iterations": 8,
+  "lr": 0.001,
+  "seed": 42,
+  "output_dir": "results/rlevolve_random200_negprot",
+  "log_every": 1,
+  "save_every": 2
+}

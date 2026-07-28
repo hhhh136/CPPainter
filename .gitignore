@@ -1,0 +1,86 @@
+# ============================================================
+# CPPainter .gitignore
+# ============================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Model weights and large files (must go to GitHub Releases or Google Drive)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.h5
+!CPPainter-Classifier/models/esm2_t6_classifier.pt
+!CPPainter-Generator/models/esm2_t6_8M_CPP_finetuned/model.safetensors
+
+# External pretrained models (users must download from HuggingFace)
+external/
+hf_models/
+
+# Training / evaluation logs
+logs/
+*.log
+wandb/
+runs/
+tb_logs/
+lightning_logs/
+
+# Temporary and cache files
+.cache/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Data files (large intermediate outputs; recompute via scripts)
+*.npy
+*.npz
+!CPPainter-Classifier/data/**/*.npy
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

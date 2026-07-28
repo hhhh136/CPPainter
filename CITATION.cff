@@ -1,0 +1,24 @@
+# CITATION.cff — Citation File Format for CPPainter
+# During peer review, author identifiers are omitted for anonymity.
+# Will be finalized after acceptance.
+
+cff-version: 1.2.0
+message: "If you use CPPainter in your research, please cite the associated paper."
+title: "CPPainter: Painting Cell-Penetrating Peptides for Identification and Generation Through Reinforcement Learning"
+authors:
+  - family-names: "[Author 1]"
+    given-names: "[Anonymous during peer review]"
+  - family-names: "[Author 2]"
+    given-names: "[Anonymous during peer review]"
+type: software
+repository-code: "https://github.com/hhhh136/CPPainter"
+license: MIT
+preferred-citation:
+  type: article
+  title: "CPPainter: Painting Cell-Penetrating Peptides for Identification and Generation Through Reinforcement Learning"
+  authors:
+    - family-names: "[Author 1]"
+      given-names: "[Anonymous during peer review]"
+  journal: "Journal of Chemical Information and Modeling"
+  year: 2026
+  status: "in review"

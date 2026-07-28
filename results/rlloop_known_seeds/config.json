@@ -1,0 +1,16 @@
+{
+  "seq_path": "data/rl_seeds_full.txt",
+  "esm_path": "./data/external/hf_models/esm2_t6_8M_CPP_finetuned",
+  "max_length": 41,
+  "temperature": 2.0,
+  "n_steps": 70,
+  "batch_size": 128,
+  "iterations": 8,
+  "lr": 0.001,
+  "seed": 42,
+  "ckpt_dir": "results/rlloop_known_seeds",
+  "log_every": 10,
+  "save_every": 20,
+  "save_generated": true,
+  "smoke_test": false
+}

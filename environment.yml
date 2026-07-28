@@ -1,0 +1,29 @@
+# Reproducible conda environment for CPPainter
+# Usage:
+#   conda env create -f environment.yml
+#   conda activate cppainter
+
+name: cppainter
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.12
+  - pytorch>=2.0
+  - pytorch-cuda=11.8
+  - numpy>=1.24
+  - pandas>=2.0
+  - scipy>=1.10
+  - scikit-learn>=1.2
+  - matplotlib>=3.6
+  - seaborn>=0.12
+  - biopython>=1.81
+  - tqdm
+  - pyyaml
+  - pip
+  - pip:
+    - transformers>=4.30,<5.0
+    - tokenizers>=0.13
